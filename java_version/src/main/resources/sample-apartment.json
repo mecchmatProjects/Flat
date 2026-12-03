@@ -1,0 +1,53 @@
+{
+  "id": "apt-1",
+  "name": "Minimal 2-Room Flat",
+  "premises": [
+    {
+      "type": "CORRIDOR",
+      "id": "cor-1",
+      "name": "Hallway",
+      "minWidth": 2.0,
+      "walls": [
+        { "start": {"x": 0, "y": 0}, "end": {"x": 2, "y": 0}, "isExit": true,  "doorCount": 1, "width": 0.25 },
+        { "start": {"x": 2, "y": 0}, "end": {"x": 2, "y": 6}, "isExit": false, "doorCount": 2, "width": 0.15 },
+        { "start": {"x": 2, "y": 6}, "end": {"x": 0, "y": 6}, "isExit": false, "doorCount": 0, "width": 0.25 },
+        { "start": {"x": 0, "y": 6}, "end": {"x": 0, "y": 0}, "isExit": false, "doorCount": 0, "width": 0.25 }
+      ],
+      "doors": [
+        { "start": {"x": 0.5, "y": 0}, "end": {"x": 1.5, "y": 0}, "material": "Steel" },
+        { "start": {"x": 2, "y": 1.0}, "end": {"x": 2, "y": 2.0}, "material": "Wood" },
+        { "start": {"x": 2, "y": 4.0}, "end": {"x": 2, "y": 5.0}, "material": "Wood" }
+      ]
+    },
+    {
+      "type": "ROOM",
+      "id": "room-1",
+      "name": "Living Room",
+      "category": "LIVING",
+      "walls": [
+        { "start": {"x": 2, "y": 0}, "end": {"x": 7, "y": 0}, "isExit": false, "doorCount": 0, "width": 0.25 },
+        { "start": {"x": 7, "y": 0}, "end": {"x": 7, "y": 3.5}, "isExit": false, "doorCount": 0, "width": 0.25 },
+        { "start": {"x": 7, "y": 3.5}, "end": {"x": 2, "y": 3.5}, "isExit": false, "doorCount": 0, "width": 0.15 },
+        { "start": {"x": 2, "y": 3.5}, "end": {"x": 2, "y": 0}, "isExit": false, "doorCount": 1, "width": 0.15 }
+      ],
+      "doors": [
+        { "start": {"x": 2, "y": 1.0}, "end": {"x": 2, "y": 2.0}, "material": "Wood" }
+      ]
+    },
+    {
+      "type": "ROOM",
+      "id": "room-2",
+      "name": "Bedroom",
+      "category": "BEDROOM",
+      "walls": [
+        { "start": {"x": 2, "y": 3.5}, "end": {"x": 7, "y": 3.5}, "isExit": false, "doorCount": 0, "width": 0.15 },
+        { "start": {"x": 7, "y": 3.5}, "end": {"x": 7, "y": 6}, "isExit": false, "doorCount": 0, "width": 0.25 },
+        { "start": {"x": 7, "y": 6}, "end": {"x": 2, "y": 6}, "isExit": false, "doorCount": 0, "width": 0.25 },
+        { "start": {"x": 2, "y": 6}, "end": {"x": 2, "y": 3.5}, "isExit": false, "doorCount": 1, "width": 0.15 }
+      ],
+      "doors": [
+        { "start": {"x": 2, "y": 4.0}, "end": {"x": 2, "y": 5.0}, "material": "Wood" }
+      ]
+    }
+  ]
+}

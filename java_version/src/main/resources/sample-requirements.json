@@ -1,0 +1,13 @@
+{
+  "minTotalArea": 40.0,
+  "maxTotalArea": 120.0,
+  "minRoomArea": 9.0,
+  "minCorridorWidth": 1.2,
+  "minExitDoors": 1,
+  "requireAllPremisesConnected": true,
+  "minAreaByCategory": {
+    "LIVING": 14.0,
+    "BEDROOM": 10.0,
+    "KITCHEN": 8.0
+  }
+}
